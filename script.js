@@ -1,6 +1,6 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/JW26AYNUAA';
 // Ссылка на бота (чек-лист). После переноса бота на аккаунт клиента поменять только здесь.
-const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=8bd06838c03e';
+const BOT_LINK = 'https://t.me/event79bot';
 
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
