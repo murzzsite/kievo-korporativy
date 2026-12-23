@@ -148,6 +148,8 @@ a{color:inherit}
 /* faq */
 .faq{padding:clamp(40px,6vw,80px) 0 clamp(56px,8vw,100px)}
 .faq__in{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+#faq{scroll-margin-top:64px}.faq__lead{align-self:start;position:sticky;top:88px}.faq__lead p{margin:18px 0 22px;max-width:37ch;color:#2A2E3C}.faq__group+ .faq__group{margin-top:30px}.faq__group h3{margin:0 0 12px;font:700 15px/1.35 var(--ft);color:#333EE5}.faq__group details p a{font-weight:600;color:#333EE5;text-decoration:underline}
+@media(max-width:900px){.faq__lead{position:static}.faq__group+ .faq__group{margin-top:24px}.faq__lead p{max-width:none}}
 .faq__list details{border-top:1.5px solid var(--ink)}
 .faq__list details:last-child{border-bottom:1.5px solid var(--ink)}
 .faq__list summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font:600 clamp(17px,1.9vw,20px)/1.3 var(--ft);position:relative}
