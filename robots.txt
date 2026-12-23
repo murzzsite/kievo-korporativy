@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/kievo-korporativy/sitemap.xml
+Sitemap: https://79event.ru/sitemap.xml
