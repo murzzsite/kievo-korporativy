@@ -1,0 +1,24 @@
+{
+  "site": "https://79event.ru",
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "brif-na-korporativ",
+      "path": "articles/brif-na-korporativ.md",
+      "title": "Бриф на корпоратив: какие вводные подготовить агентству",
+      "description": "Как собрать единый бриф на корпоратив в Москве, чтобы сравнить предложения площадок, программы и сметы.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://79event.ru/blog/preview/d29e537f34fd/brif-na-korporativ/"
+    },
+    {
+      "slug": "kak-vybrat-ploshchadku-dlya-korporativa",
+      "path": "articles/kak-vybrat-ploshchadku-dlya-korporativa.md",
+      "title": "Как сравнить площадки для корпоратива в Москве",
+      "description": "Практическая таблица для выбора места проведения корпоратива: расположение, зал, питание, техника, условия аренды.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://79event.ru/blog/preview/bb6466be0320/kak-vybrat-ploshchadku-dlya-korporativa/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}

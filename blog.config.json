@@ -1,0 +1,39 @@
+{
+  "siteName": "Кьево",
+  "siteUrl": "https://79event.ru",
+  "lang": "ru",
+  "repo": "murzzsite/kievo-korporativy",
+  "ref": "JW26AYNUAA",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Полезные статьи от Кьево",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Ивент-агентство Кьево",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Обсудим ваш корпоратив",
+  "ctaText": "Пришлите дату, число гостей, формат и ориентир бюджета. Подготовим предложение по вашему мероприятию.",
+  "ctaButton": "Обсудить корпоратив",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 3,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "b1f2da07b06dfdd4c014bc90a9d2ddb0",
+  "previewSecret": "c1d01beeae41bfeb",
+  "theme": {
+    "accent": "var(--mk-accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--mk-accent) 10%, #ffffff)"
+  }
+}
