@@ -23,7 +23,7 @@ function withChecklistSource(lead) {
   return channel ? { ...lead, 'Метка источника': channel } : lead;
 }
 // Ссылка на бота (чек-лист). После переноса бота на аккаунт клиента поменять только здесь.
-const BOT_LINK = 'https://t.me/event79bot';
+const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=8bd06838c03e';
 
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
