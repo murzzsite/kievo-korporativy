@@ -159,8 +159,25 @@ const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=8bd06838c03e';
   // ===== FORM -> CLOUDFLARE WORKER -> TELEGRAM =====
   const form = $('#leadForm');
   const msg = $('#formMsg');
+  let sendingLead = false;
+  async function submitLead(options) {
+    const request = new AbortController();
+    const deadline = setTimeout(() => request.abort(), 15000);
+    sendingLead = true;
+    try {
+      const response = await fetch(LEAD_ENDPOINT, { ...options, signal: request.signal });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const receipt = await response.json();
+      if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
+    } finally {
+      clearTimeout(deadline);
+      sendingLead = false;
+    }
+  }
+
   form?.addEventListener('submit', async e => {
     e.preventDefault();
+    if (sendingLead) return;
     {
       const fields = e.currentTarget.elements;
       if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
@@ -198,19 +215,18 @@ const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=8bd06838c03e';
     btn.disabled = true;
     btn.textContent = 'Отправляем...';
     try {
-      const resp = await fetch(LEAD_ENDPOINT, {
+      await submitLead({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(withChecklistSource(payload)),
       });
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
       btn.textContent = 'Отправлено';
       msg.textContent = 'Спасибо! Коммерческое предложение придёт в течение часа.';
       form.reset();
     } catch (err) {
       console.error(err);
-      btn.textContent = 'Ошибка, попробуйте ещё раз';
-      msg.textContent = 'Не удалось отправить. Попробуйте ещё раз или откройте бота в Telegram.';
+      btn.textContent = 'Нет подтверждения';
+      msg.textContent = 'Не удалось подтвердить отправку. Данные остались в форме. Попробуйте ещё раз или откройте бота в Telegram.';
       msg.classList.add('err');
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3000);
